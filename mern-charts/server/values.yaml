@@ -36,11 +36,12 @@ env:
 ingress:
   enabled: true
   className: traefik
-  annotations: {}
   hosts:
     - host: mern-app.local
       paths:
-        - path: /api
+        - path: /record
+          pathType: Prefix
+        - path: /update
           pathType: Prefix
   tls: []
 
